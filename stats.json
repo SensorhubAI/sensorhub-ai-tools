@@ -1,19 +1,19 @@
 {
   "window": "30d",
-  "asOf": "2026-12-05T04:04:13Z",
-  "analyzed": 2851784,
-  "signals": 210825,
+  "asOf": "2026-12-06T04:04:22Z",
+  "analyzed": 2841707,
+  "signals": 206433,
   "envs": {
     "prod": {
-      "analyzed": 2177140,
-      "signals": 178962,
-      "socialPosts": 1231888
+      "analyzed": 2204953,
+      "signals": 178687,
+      "socialPosts": 1237879
     },
     "alpha": {
-      "analyzed": 739912,
-      "signals": 31863,
-      "socialPosts": 383931,
-      "overlapDeduction": 65268
+      "analyzed": 696332,
+      "signals": 27746,
+      "socialPosts": 350456,
+      "overlapDeduction": 59578
     }
   }
 }
